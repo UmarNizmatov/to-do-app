@@ -1,0 +1,40 @@
+{
+  "appVersion": "1.0.0",
+  "launcherName": "Todo App",
+  "packageId": "com.modernTodo.app",
+  "signingKey": {
+    "file": "",
+    "alias": ""
+  },
+  "signing": {
+    "file": "",
+    "alias": ""
+  },
+  "backgroundColor": "#667eea",
+  "themeColor": "#667eea",
+  "navigationColor": "#667eea",
+  "navigationColorDark": "#764ba2",
+  "navigationDividerColor": "#667eea",
+  "navigationDividerColorDark": "#764ba2",
+  "display": "standalone",
+  "orientation": "portrait",
+  "startUrl": "/index.html",
+  "iconUrl": "icon-512.png",
+  "maskableIconUrl": "icon-512.png",
+  "monochromeIconUrl": "",
+  "shortcuts": [],
+  "features": {
+    "locationServices": false,
+    "playBilling": false
+  },
+  "enableNotifications": false,
+  "enableSiteSettingsShortcut": true,
+  "isChromeOSOnly": false,
+  "webManifestUrl": "./manifest.json",
+  "includeSourceCode": false,
+  "fallbackType": "customtabs",
+  "minSdkVersion": 21,
+  "targetSdkVersion": 33,
+  "compileSdkVersion": 33,
+  "buildToolsVersion": "33.0.0"
+}
